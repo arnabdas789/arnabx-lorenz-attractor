@@ -1,4 +1,16 @@
-# arnabx-lorenz-attractor
-### 🦋 Chaos Theory Lorenz Trajectory
+# Lorenz Attractor
 
-[![Live](https://img.shields.io/badge/Live-Launch-00C853?style=for-the-badge)](https://arnabdas789.github.io/arnabx-lorenz-attractor/)
+[![Live Demo](https://shields.io)](https://github.ioarnabx-lorenz-attractor/)
+[![License: MIT](https://shields.io)](LICENSE)
+
+Part of the **31-Pillar ArnabX Open-Source Ecosystem**.
+
+## 🚀 Live Preview
+👉 **[Open Lorenz Attractor Live](https://github.ioarnabx-lorenz-attractor/)**
+
+## 🛠️ Run Locally
+```bash
+git clone https://github.com/arnabdas789/arnabx-lorenz-attractor.git\(
+cd arnabx-lorenz-attractor
+python3 -\)m http.server 8000
+```
